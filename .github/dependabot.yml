@@ -1,0 +1,16 @@
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directories:
+      - "/*/agent-harness"
+      - "/cli-hub"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "npm"
+    directory: "/sketch/agent-harness"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
